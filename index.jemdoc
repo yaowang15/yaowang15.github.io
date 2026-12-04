@@ -33,6 +33,10 @@ During my Ph.D. study, I was a visiting student at the H. Milton Stewart School 
 *I am looking for highly motivated Ph.D. and Master students with strong mathematical background, who are interest in high-dimensional data analysis, machine learning and optimization.*
 
 == Selected Working Papers
+
+- [https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7403958
+   Deployable Offline-to-Online Learning for Personalized Assortment Decisions under the MNL Choice Model]
+       (2026; with X. Chi et al.), /Major Revision at Manufacturing & Service Operations Management/.
 - [https://arxiv.org/pdf/2310.02543
    Tensor Completion Leveraging Graph Information: A Dynamic Regularization Approach with Statistical Guarantees]
        (2026; with K. Wang et al.).
@@ -53,22 +57,15 @@ During my Ph.D. study, I was a visiting student at the H. Milton Stewart School 
 - [https://arxiv.org/pdf/2511.06610
     Non-Rival Data as Rival Products: An Encapsulation-Forging Approach for Data Synthesis]
     (2025; with K. Wang, J. Li and S.B. Lin).
-  - [https://arxiv.org/pdf/2507.17528
+- [https://arxiv.org/pdf/2507.17528
     Generalized Low-rank Matrix Contextual Bandits with Graph Information]
     (2025; with  J. Li, Y. Kang, S. Gao and Z. Xiao).
-- [doc/ijoc-v3.pdf
-Profit-Driven Team Grouping in Social Networks]
-(2023; with S. Tang, J. Yuan and T. Li)
-- [https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4128032
-Enabling Collaborative Diagnosis through Novel
-Distributed Learning System with Autonomy]
-(2022; with X. Liu, S. Tang  and S.B. Lin).
 
 
 == Selected Published Articles
 - [https://www.nature.com/articles/s41467-026-76404-8
 CoxFormer enables Spatial Omics Inference with Multimodal Generative Modeling]
-(with Y. Yang et al.), /Nature Communications, forthcoming/, 2026.
+(with Y. Yang et al.), /Nature Communications/, 2026.
 
 - [doc/MS.pdf
 Assortment Optimization for the Multinomial Logit Model with Repeated Customer Interactions]
